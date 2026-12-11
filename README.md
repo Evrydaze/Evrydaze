@@ -26,6 +26,8 @@ Bachelor of Science in Information Systems | Expected 2027
 
 ### Python Data Science Portfolio
 
+- [View Project Repository](https://github.com/Evrydaze/python-data-science-portfolio)
+
 A collection of projects demonstrating exploratory data analysis, statistical analysis, data visualization, and predictive modeling.
 
 - **Charity Donor Prediction:** Machine learning models designed to identify potential donors, predict donation amounts, and evaluate marketing campaign profitability.
@@ -34,6 +36,8 @@ A collection of projects demonstrating exploratory data analysis, statistical an
 ### EvryDaze Cafe
 
 A coffee shop website designed and developed using HTML and CSS, demonstrating front-end web development and website design.
+
+[Live Website](https://evrydaze.github.io/evrydaze-cafe/) | [Source Code](https://github.com/Evrydaze/evrydaze-cafe)
 
 ## Professional Interests
 
